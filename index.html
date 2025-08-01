@@ -1,10 +1,25 @@
+<!--
+How to upload/replace files on GitHub:
+1. Go to your repository on GitHub.
+2. Click **Add file → Upload files**.
+3. Drag your updated `index.html` into the window.
+4. If the file has the same name (`index.html`), GitHub will detect it as a replacement.
+5. To add a new file (like `app-icon.png`), drag that file in as well.
+6. Scroll down and click **Commit changes**.
+7. Then go to **Settings → Pages**, set branch to `main`, folder `/ (root)`, and Save.
+8. Your link will appear at the top of the Pages section.
+-->
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>The Tully Wedding Countdown</title>
-  <link rel="icon" type="image/png" href="app-icon.png" />
+
+  <!-- Add multiple favicon sizes for better support -->
+  <link rel="icon" href="app-icon.png" type="image/png" />
+  <link rel="apple-touch-icon" href="app-icon.png" />
+
   <style>
     body {
       font-family: 'Treasure Map Deadhand', cursive, Arial, sans-serif;
